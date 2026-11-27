@@ -1,6 +1,6 @@
-langchain==0.2.0
-langchain-openai
-langchain-community
+langchain>=0.3.30,<0.4
+langchain-openai>=0.3,<0.4
+langchain-community>=0.3,<0.4
 openai
 python-dotenv
 pandas
@@ -9,6 +9,6 @@ openpyxl
 matplotlib
 seaborn
 anthropic
-langchain-google-genai
+langchain-google-genai<3
 pymupdf
 google-generativeai

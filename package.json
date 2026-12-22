@@ -30,14 +30,14 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.71.2",
-    "@aws-sdk/client-bedrock-runtime": "^3.975.0",
-    "@google/genai": "^1.38.0",
-    "@langchain/core": "^0.3.0",
-    "@langchain/google-genai": "^0.1.0",
-    "@langchain/openai": "^0.3.0",
-    "dotenv": "^16.4.0",
-    "openai": "^6.16.0",
+    "@anthropic-ai/sdk": "^1.21.0",
+    "@aws-sdk/client-bedrock-runtime": "^3.1194.0",
+    "@google/genai": "^3.9.0",
+    "@langchain/core": "^1.5.5",
+    "@langchain/google-genai": "^2.3.10",
+    "@langchain/openai": "^1.8.8",
+    "dotenv": "^18.0.10",
+    "openai": "^7.74.1",
     "xlsx": "^0.18.5"
   },
   "devDependencies": {

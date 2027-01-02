@@ -9,7 +9,7 @@
 const xlsx = require('xlsx');
 const fs = require('fs');
 const path = require('path');
-const { ChatOpenAI } = require("@langchain/openai");
+const { AzureChatOpenAI } = require("@langchain/openai");
 const { HumanMessage } = require("@langchain/core/messages");
 const { GoogleGenAI } = require("@google/genai");
 const Anthropic = require("@anthropic-ai/sdk");
@@ -109,7 +109,7 @@ const MODEL_CONFIGS = {
 
 // Crear modelo Azure OpenAI (LangChain) - foundation29-ai endpoint
 function createAzureModel(deployment) {
-  return new ChatOpenAI({
+  return new AzureChatOpenAI({
     modelName: deployment,
     azure: true,
     azureOpenAIApiKey: config.O_A_K_GPT5MINI,
@@ -123,7 +123,7 @@ function createAzureModel(deployment) {
 // Crear modelo Azure OpenAI Sweden (LangChain) - nav29sweden endpoint
 // GPT-5.2 con reasoning_effort: high
 function createAzureSwedenModel(deployment) {
-  return new ChatOpenAI({
+  return new AzureChatOpenAI({
     modelName: deployment,
     azure: true,
     azureOpenAIApiKey: config.AZURE_GPT52_KEY,
